@@ -1,0 +1,10 @@
+Warehouse, Salesarea,Round,Capacity,Usage,Cube utilization (%),Overflow (%),Orderlines per week,Pallets/Tanks per week,Hours per week,Flexible manpower (FTE)
+Raw materials warehouse,,0,900,840.48,0.9339,0.1081,1.0411,212.4414,73.7963,0.1546
+Raw materials warehouse,,1,1000,821.59,0.8216,0.0542,1.0433,205.116,66.8976,0.0677
+Raw materials warehouse,,2,1000,686.1,0.6861,0.024,0.9551,199.8081,62.1568,0.0347
+Tank yard,,0,20,5.8538,0.0,0.0,0.2075,1.195,,
+Tank yard,,1,20,5.7476,0.0,0.0,0.2087,1.1705,,
+Tank yard,,2,20,5.5064,0.0,0.0,0.2075,1.1181,,
+Finished goods warehouse,DC Netherlands,0,1500,1061.1232,0.7074,0.0015,17.8175,334.5302,99.8428,0.0853
+Finished goods warehouse,DC Netherlands,1,1500,1029.5909,0.6864,0.0001,17.8175,334.5302,96.6869,0.0544
+Finished goods warehouse,DC Netherlands,2,1300,961.383,0.7395,0.001,17.7304,332.9023,93.0532,0.0425

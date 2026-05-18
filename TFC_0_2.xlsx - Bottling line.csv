@@ -1,0 +1,4 @@
+Bottling line,Round,Run time per week (hours),Changeover time per week (hours),Breakdown time per week (hours),Unused capacity per week (hours),Overtime per week (hours),Run time (%),Changeover time (%),Breakdown time (%),Unused capacity (%),Overtime (%),Start up productivity loss (value),Production plan adherence (%),Outsourced (hours),Outsourced (%)
+Swiss Fill 2,0,62.5896,12.1013,10.8484,3.9364,9.3928,0.7824,0.1513,0.1356,0.0492,0.1174,8434.9009,0.7872,0,0
+Swiss Fill 2,1,61.4283,12.5084,10.6238,35.5555,0.0094,0.5119,0.1042,0.0885,0.2963,0.0001,8564.3047,0.9402,0,0
+Swiss Fill 2,2,58.8614,10.2354,10.2011,40.7815,0.0055,0.4905,0.0853,0.085,0.3398,0.0,9268.0929,0.9487,0,0
